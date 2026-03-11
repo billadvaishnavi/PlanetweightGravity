@@ -1,0 +1,17 @@
+<Solution>
+  <Project Path="arrayFun/arrayFun.csproj" />
+  <Project Path="Arrayof_obj/Arrayof_obj.csproj" Id="d25079e6-0b04-454f-a5d5-f32882511244" />
+  <Project Path="Class_demo/Class_demo.csproj" Id="74cbfdc3-01eb-4d6a-bb1f-3ce2e394bbb1" />
+  <Project Path="ConstrcChain/ConstrcChain.csproj" Id="fd3d1457-e698-4e8a-8cdf-a4522095afea" />
+  <Project Path="EnvironVar/EnvironVar.csproj" />
+  <Project Path="IsAs_Operator/IsAs_Operator.csproj" Id="bdcc1117-b18d-4044-86e6-160ea8ada982" />
+  <Project Path="jaggedArray/jaggedArray.csproj" Id="d05507e4-12db-4105-82c3-aafb1cde7c68" />
+  <Project Path="named_default_para/named_default_para.csproj" Id="8967b594-0c3d-4dac-9144-8dd776711664" />
+  <Project Path="nullAble/nullAble.csproj" Id="ba9f3ebc-489c-4d65-b0e0-dfcae67359b3" />
+  <Project Path="outKeyword/outKeyword.csproj" Id="0d499385-7141-4fc6-b9b8-5c17e7da7b33" />
+  <Project Path="paramsRef/paramsRef.csproj" Id="18ded2d7-c650-4712-ab68-356de30dc3ca" />
+  <Project Path="PlanetWeightCalculator/PlanetWeightCalculator.csproj" Id="87e7fd2a-5146-4439-8149-d7e171099666" />
+  <Project Path="ProgOn==/ProgOn==.csproj" Id="ac6032d8-783d-4478-a50c-7f4651a204e0" />
+  <Project Path="static_constc/static_constc.csproj" Id="1875521a-d5ad-4399-9dea-c8c7163e391f" />
+  <Project Path="Strings_All/Strings_All.csproj" Id="ecddcf44-14aa-43d1-8a43-25841031ff7c" />
+</Solution>
